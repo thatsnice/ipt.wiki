@@ -10,7 +10,15 @@ IPT is a collection of tools for fetching, normalizing and publishing real-world
 
 ## Components
 
+- Configuration manager
+  - CRUD for
+    - admin info (users, authz, authn, etc.)
+    - event sources
+    - aggregations/associations
+    - engine preferences (pull frequency, expiration policies, etc)
+
 - Fetcher
+  - Maps a source of events and transformation information to the events it produces
   - Consumes
     - a URL 
     - a transformer
@@ -18,11 +26,15 @@ IPT is a collection of tools for fetching, normalizing and publishing real-world
     - normalized event data
 
 - Transformer
+  - Maps raw data to event(s)
   - Consumes
     - event data
     - transformation descriptions
   - Produces
     - Events
 
-- Aggregator/Persistence/Editor (it may be possible to split this up)
-  - Get/Put/Delete/Query objects and relationships
+- Engine
+  - Mechanism for running processes
+
+- Front end
+  - UI for Configuration Manager and start/stop/restart of persistent processes
