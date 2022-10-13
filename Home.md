@@ -4,14 +4,15 @@ IPT is a collection of tools for fetching, normalizing and publishing real-world
 
 ## Design compromise(s)
 
-As of version 0.0 the tools are designed to operate on discrete objects rather than processing streams as they come in. In the future this should be changed for future-proofing's sake, but for now getting something out the door is more important. Notably, the 'fetch()' in v18.3.0 got a 'Forbidden' error from the San Diego Reader URL. v18.10.0 works.
+As of version 0.0 the tools are designed to operate on discrete objects rather than processing streams as they come in. In the future this should be changed for future-proofing's sake, but for now getting something out the door is more important. 
 
 ## Dependencies
 
 - [Schema.org](https://schema.org), especially [Event](https://schema.org/Event).
 - Some graph database, not yet chosen
 - NodeJS and CoffeeScript
-- Experimental '[fetch()](https://nodejs.org/dist/latest/docs/api/globals.html#fetch)' support added to NodeJS in v17.5.0
+- Experimental '[fetch()](https://nodejs.org/dist/latest/docs/api/globals.html#fetch)' support added to NodeJS in v17.5.0.
+  - Notably, the 'fetch()' in v18.3.0 got a 'Forbidden' error from the San Diego Reader URL. v18.10.0 works.
 
 ## Components
 
