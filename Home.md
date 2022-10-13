@@ -11,6 +11,7 @@ As of version 0.0 the tools are designed to operate on discrete objects rather t
 - [Schema.org](https://schema.org), especially [Event](https://schema.org/Event).
 - Some graph database, not yet chosen
 - NodeJS and CoffeeScript
+- Experimental '[fetch()](https://nodejs.org/dist/latest/docs/api/globals.html#fetch)' support added to NodeJS in v17.5.0
 
 ## Components
 
