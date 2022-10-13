@@ -2,9 +2,13 @@ Welcome to the IPT wiki!
 
 IPT is a collection of tools for fetching, normalizing and publishing real-world event information, such as when/where a party was/is/will be.
 
+## Design compromise(s)
+
+As of version 0.0 the tools are designed to operate on discrete objects rather than processing streams as they come in. In the future this should be changed for future-proofing's sake, but for now getting something out the door is more important.
+
 ## Dependencies
 
-- [Schema.org], especially [Event](https://schema.org/Event).
+- [Schema.org](https://schema.org), especially [Event](https://schema.org/Event).
 - Some graph database, not yet chosen
 - NodeJS and CoffeeScript
 
